@@ -134,3 +134,11 @@ The model detects the following diseases:
 
 Open the HTML files in your browser or use a local server to view the application.
 
+#### Model Files
+
+Due to GitHub size limitations, model files are hosted on Google Drive.
+
+- Baseline CNN Model: [Download Here](https://drive.google.com/file/d/12itnlKv9y0XUA0keDu4xERSif8KlVWSv/view?usp=sharing)
+- Disease Detection Model: [Download Here](https://drive.google.com/file/d/1vWmLN6xxvX4yNmeOQKkxcnfbKQQVxQyO/view?usp=sharing)
+
+
